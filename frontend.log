@@ -1,0 +1,178 @@
+[9:01:31] [LOG] [Feed] Fetching posts
+[9:01:32] [INFO] 🌐 HTTP GET /api/posts → 200  (712ms)
+[9:01:32] [LOG] [Feed] Posts loaded: 0
+[9:01:46] [LOG] [Feed] Fetching posts
+[9:01:47] [INFO] 🌐 HTTP GET /api/posts → 200  (557ms)
+[9:01:47] [LOG] [Feed] Posts loaded: 0
+[9:01:58] [LOG] [Feed] Fetching posts
+[9:01:59] [INFO] 🌐 HTTP GET /api/posts → 200  (907ms)
+[9:01:59] [LOG] [Feed] Posts loaded: 0
+[9:02:04] [LOG] [Feed] Creating post
+[9:02:05] [INFO] 🌐 HTTP POST /api/posts → 200  (685ms)
+[9:02:05] [LOG] [Feed] Post created successfully
+[9:02:05] [LOG] [Feed] Fetching posts
+[9:02:06] [INFO] 🌐 HTTP GET /api/posts → 200  (616ms)
+[9:02:06] [LOG] [Feed] Posts loaded: 1
+[9:02:09] [LOG] [Feed] Adding reaction: like
+[9:02:10] [INFO] 🌐 HTTP POST /api/reactions → 200  (584ms)
+[9:02:10] [LOG] [Feed] Reaction updated
+[9:02:10] [LOG] [Feed] Fetching posts
+[9:02:11] [INFO] 🌐 HTTP GET /api/posts → 200  (625ms)
+[9:02:11] [LOG] [Feed] Posts loaded: 1
+[9:02:12] [LOG] [Feed] Adding reaction: like
+[9:02:13] [INFO] 🌐 HTTP POST /api/reactions → 200  (584ms)
+[9:02:14] [LOG] [Feed] Reaction updated
+[9:02:14] [LOG] [Feed] Fetching posts
+[9:02:15] [INFO] 🌐 HTTP GET /api/posts → 200  (613ms)
+[9:02:15] [LOG] [Feed] Posts loaded: 1
+[9:02:16] [LOG] [Feed] Fetching comments for post: 68fcd859f47d084dc57486d9
+[9:02:17] [INFO] 🌐 HTTP GET /api/comments?postId=68fcd859f47d084dc57486d9 → 200  (583ms)
+[9:02:18] [LOG] [Feed] Comments loaded: 0
+[9:02:20] [LOG] [Feed] Adding comment
+[9:02:20] [INFO] 🌐 HTTP POST /api/comments → 200  (652ms)
+[9:02:20] [LOG] [Feed] Comment added
+[9:02:20] [LOG] [Feed] Fetching comments for post: 68fcd859f47d084dc57486d9
+[9:02:20] [LOG] [Feed] Fetching posts
+[9:02:21] [INFO] 🌐 HTTP GET /api/comments?postId=68fcd859f47d084dc57486d9 → 200  (619ms)
+[9:02:22] [LOG] [Feed] Comments loaded: 1
+[9:02:22] [INFO] 🌐 HTTP GET /api/posts → 200  (1024ms)
+[9:02:22] [LOG] [Feed] Posts loaded: 1
+[9:12:29] [LOG] [Feed] Fetching posts
+[9:12:30] [INFO] 🌐 HTTP GET /api/posts → 200  (909ms)
+[9:12:31] [LOG] [Feed] Posts loaded: 4
+[9:13:21] [LOG] [Profile] Loading profile for user: 68fcd834f47d084dc57486d3
+[9:13:21] [LOG] [Profile] Loading posts for user: 68fcd834f47d084dc57486d3
+[9:13:22] [INFO] 🌐 HTTP GET /api/user/profile?userId=68fcd834f47d084dc57486d3 → 200  (893ms)
+[9:13:22] [LOG] [Profile] Profile loaded: {
+  "_id": "68fcd834f47d084dc57486d3",
+  "name": "leopoldo",
+  "email": "leopoldodante456@gmail.com",
+  "email_verified": 0,
+  "createdAt": "2025-10-25T14:01:24.699Z",
+  "updatedAt": "2025-10-25T14:11:14.529Z",
+  "createdBy": "68fcd236fefa9ae78a4a8eb5",
+  "bio": "Desarrollador apasionado por la tecnología y las redes sociales 🚀",
+  "birth_date": "1995-06-15T00:00:00.000Z",
+  "location": "Madrid, España",
+  "occupation": "Desarrollador Full Stack",
+  "relationship_status": "single",
+  "id": "68fcd834f47d084dc57486d3",
+  "followersCount": 0,
+  "followingCount": 0,
+  "postsCount": 0
+}
+[9:13:22] [ERROR] [Profile] Error loading profile: {}
+[9:13:22] [INFO] 🌐 HTTP GET /api/posts?authorId=68fcd834f47d084dc57486d3 → 200  (1093ms)
+[9:13:22] [LOG] [Profile] Loaded 4 posts
+[9:13:40] [LOG] [Feed] Fetching posts
+[9:13:41] [INFO] 🌐 HTTP GET /api/posts → 200  (973ms)
+[9:13:41] [LOG] [Feed] Posts loaded: 4
+[9:13:43] [LOG] [Profile] Loading profile for user: 68fcd834f47d084dc57486d3
+[9:13:43] [LOG] [Profile] Loading posts for user: 68fcd834f47d084dc57486d3
+[9:13:44] [INFO] 🌐 HTTP GET /api/user/profile?userId=68fcd834f47d084dc57486d3 → 200  (704ms)
+[9:13:44] [LOG] [Profile] Profile loaded: {
+  "_id": "68fcd834f47d084dc57486d3",
+  "name": "leopoldo",
+  "email": "leopoldodante456@gmail.com",
+  "email_verified": 0,
+  "createdAt": "2025-10-25T14:01:24.699Z",
+  "updatedAt": "2025-10-25T14:11:14.529Z",
+  "createdBy": "68fcd236fefa9ae78a4a8eb5",
+  "bio": "Desarrollador apasionado por la tecnología y las redes sociales 🚀",
+  "birth_date": "1995-06-15T00:00:00.000Z",
+  "location": "Madrid, España",
+  "occupation": "Desarrollador Full Stack",
+  "relationship_status": "single",
+  "id": "68fcd834f47d084dc57486d3",
+  "followersCount": 0,
+  "followingCount": 0,
+  "postsCount": 0
+}
+[9:13:44] [ERROR] [Profile] Error loading profile: {}
+[9:13:44] [INFO] 🌐 HTTP GET /api/posts?authorId=68fcd834f47d084dc57486d3 → 200  (768ms)
+[9:13:44] [LOG] [Profile] Loaded 4 posts
+[9:13:45] [LOG] [Feed] Fetching posts
+[9:13:46] [INFO] 🌐 HTTP GET /api/posts → 200  (865ms)
+[9:13:46] [LOG] [Feed] Posts loaded: 4
+[9:13:49] [LOG] [Profile] Loading profile for user: 68fcd834f47d084dc57486d3
+[9:13:49] [LOG] [Profile] Loading posts for user: 68fcd834f47d084dc57486d3
+[9:13:50] [INFO] 🌐 HTTP GET /api/user/profile?userId=68fcd834f47d084dc57486d3 → 200  (610ms)
+[9:13:50] [LOG] [Profile] Profile loaded: {
+  "_id": "68fcd834f47d084dc57486d3",
+  "name": "leopoldo",
+  "email": "leopoldodante456@gmail.com",
+  "email_verified": 0,
+  "createdAt": "2025-10-25T14:01:24.699Z",
+  "updatedAt": "2025-10-25T14:11:14.529Z",
+  "createdBy": "68fcd236fefa9ae78a4a8eb5",
+  "bio": "Desarrollador apasionado por la tecnología y las redes sociales 🚀",
+  "birth_date": "1995-06-15T00:00:00.000Z",
+  "location": "Madrid, España",
+  "occupation": "Desarrollador Full Stack",
+  "relationship_status": "single",
+  "id": "68fcd834f47d084dc57486d3",
+  "followersCount": 0,
+  "followingCount": 0,
+  "postsCount": 0
+}
+[9:13:50] [ERROR] [Profile] Error loading profile: {}
+[9:13:50] [INFO] 🌐 HTTP GET /api/posts?authorId=68fcd834f47d084dc57486d3 → 200  (922ms)
+[9:13:50] [LOG] [Profile] Loaded 4 posts
+[9:13:53] [LOG] [Feed] Fetching posts
+[9:13:54] [INFO] 🌐 HTTP GET /api/posts → 200  (790ms)
+[9:13:54] [LOG] [Feed] Posts loaded: 4
+[9:13:55] [LOG] [Feed] Adding reaction: like
+[9:13:56] [INFO] 🌐 HTTP POST /api/reactions → 200  (708ms)
+[9:13:57] [LOG] [Feed] Reaction updated
+[9:13:57] [LOG] [Feed] Fetching posts
+[9:13:57] [INFO] 🌐 HTTP GET /api/posts → 200  (718ms)
+[9:13:57] [LOG] [Feed] Posts loaded: 4
+[9:14:06] [LOG] [Profile] Loading profile for user: 68fcd834f47d084dc57486d3
+[9:14:06] [LOG] [Profile] Loading posts for user: 68fcd834f47d084dc57486d3
+[9:14:06] [INFO] 🌐 HTTP GET /api/user/profile?userId=68fcd834f47d084dc57486d3 → 200  (691ms)
+[9:14:06] [LOG] [Profile] Profile loaded: {
+  "_id": "68fcd834f47d084dc57486d3",
+  "name": "leopoldo",
+  "email": "leopoldodante456@gmail.com",
+  "email_verified": 0,
+  "createdAt": "2025-10-25T14:01:24.699Z",
+  "updatedAt": "2025-10-25T14:11:14.529Z",
+  "createdBy": "68fcd236fefa9ae78a4a8eb5",
+  "bio": "Desarrollador apasionado por la tecnología y las redes sociales 🚀",
+  "birth_date": "1995-06-15T00:00:00.000Z",
+  "location": "Madrid, España",
+  "occupation": "Desarrollador Full Stack",
+  "relationship_status": "single",
+  "id": "68fcd834f47d084dc57486d3",
+  "followersCount": 0,
+  "followingCount": 0,
+  "postsCount": 0
+}
+[9:14:06] [ERROR] [Profile] Error loading profile: {}
+[9:14:06] [INFO] 🌐 HTTP GET /api/posts?authorId=68fcd834f47d084dc57486d3 → 200  (896ms)
+[9:14:07] [LOG] [Profile] Loaded 4 posts
+[9:14:08] [LOG] [Feed] Fetching posts
+[9:14:09] [INFO] 🌐 HTTP GET /api/posts → 200  (798ms)
+[9:14:09] [LOG] [Feed] Posts loaded: 4
+[9:15:14] [LOG] [Feed] Creating post
+[9:15:14] [LOG] [Feed] Uploading 1 files
+[9:15:18] [INFO] 🌐 HTTP POST /api/upload → 200  (3835ms)
+[9:15:18] [LOG] [Feed] File uploaded: captura_de_pantalla_2025-10-24_210339.png
+[9:15:19] [INFO] 🌐 HTTP POST /api/posts → 200  (608ms)
+[9:15:19] [LOG] [Feed] Post created successfully
+[9:15:19] [LOG] [Feed] Fetching posts
+[9:15:20] [INFO] 🌐 HTTP GET /api/posts → 200  (917ms)
+[9:15:20] [LOG] [Feed] Posts loaded: 5
+[9:15:48] [LOG] [Feed] Fetching posts
+[9:15:49] [INFO] 🌐 HTTP GET /api/posts → 200  (874ms)
+[9:15:49] [LOG] [Feed] Posts loaded: 5
+[9:16:09] [LOG] [Feed] Fetching posts
+[9:16:10] [INFO] 🌐 HTTP GET /api/posts → 200  (916ms)
+[9:16:10] [LOG] [Feed] Posts loaded: 5
+[9:31:19] [LOG] [Feed] Fetching posts
+[9:31:20] [INFO] 🌐 HTTP GET /api/posts → 200  (852ms)
+[9:31:20] [LOG] [Feed] Posts loaded: 5
+[9:53:54] [LOG] [Feed] Fetching posts
+[9:53:55] [INFO] 🌐 HTTP GET /api/posts → 200  (1029ms)
+[9:53:55] [LOG] [Feed] Posts loaded: 9
+

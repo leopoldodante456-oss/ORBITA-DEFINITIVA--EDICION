@@ -1,0 +1,11 @@
+
+> start
+> NEXT_TELEMETRY_DISABLED=1 DISABLE_OPENNEXT=true PORT=80 next start
+
+   ▲ Next.js 15.5.4
+   - Local:        http://localhost:80
+   - Network:      http://103.23.61.67:80
+
+ ✓ Starting...
+[2025-10-25 17:02:10.285] [INFO] Logger initialized
+[2025-10-25 17:02:10.286] [INFO]  ✓ Ready in 685ms
